@@ -140,19 +140,21 @@ export default function Hero() {
             >
               <span>C# / .NET</span>
               <span className="text-nearblack/20">·</span>
-              <span>CLOUD ARCHITECTURE</span>
+              <span>121+ MERGED MICROSOFT PRs</span>
               <span className="text-nearblack/20">·</span>
-              <span>OPEN SOURCE</span>
+              <span>AUTONOMOUS AGENTS</span>
+              <span className="text-nearblack/20">·</span>
+              <span>DEVELOPER TOOLS</span>
             </motion.div>
 
-            {/* Narrative description directly from resume */}
+            {/* Narrative description */}
             <motion.p
               initial={{ opacity: 0, y: 25 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.65, duration: 0.8, ease: EASE }}
               className="text-base sm:text-lg text-nearblack/70 leading-relaxed font-normal max-w-xl mb-8"
             >
-              Results-driven Software Engineer with 4+ years of experience architecting and deploying high-performance enterprise applications, event-driven microservices, and developer tools across <strong className="text-nearblack font-semibold">.NET, C#, Azure DevOps, AWS, Kafka, and Docker</strong>.
+              Results-driven Software Engineer and Core Open-Source Contributor with 4+ years of experience architecting high-performance enterprise systems across <strong className="text-nearblack font-semibold">.NET, C#, Roslyn, Azure, AWS, and Playwright</strong>. Creator of <strong className="text-nearblack font-semibold">DotNet.AutoNormalize</strong>, <strong className="text-nearblack font-semibold">BugHunt</strong>, and <strong className="text-nearblack font-semibold">WhyUI</strong>, with 121+ merged PRs across the Microsoft &amp; .NET Foundation ecosystem.
             </motion.p>
 
             {/* Tech tags preview */}
@@ -162,7 +164,7 @@ export default function Hero() {
               transition={{ delay: 0.8, duration: 0.7, ease: EASE }}
               className="flex flex-wrap gap-2 mb-10"
             >
-              {['C#', '.NET 8', 'ASP.NET Core', 'Azure', 'AWS Lambda', 'Kafka', 'Docker', 'Kubernetes', 'Roslyn'].map((t) => (
+              {['C#', '.NET 8/9', 'ASP.NET Core', 'Roslyn', 'Playwright', 'Azure', 'Docker', 'Kafka', 'AIEO', 'NuGet'].map((t) => (
                 <span
                   key={t}
                   className="px-2.5 py-1 bg-nearblack/[0.04] border border-nearblack/[0.06] font-mono text-[10px] tracking-[0.06em] text-nearblack/60 uppercase"

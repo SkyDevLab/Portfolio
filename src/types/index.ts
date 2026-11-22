@@ -37,6 +37,7 @@ export interface OpenSourceContribution {
   repo: string;
   repoUrl: string;
   contribution: string;
+  title?: string;
   technology: string;
   description: string;
   prNumber?: string;

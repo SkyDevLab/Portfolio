@@ -14,29 +14,39 @@ function GithubIcon({ size = 14, className = '' }: { size?: number; className?: 
 
 const proofLinks = [
   {
+    label: 'Microsoft & .NET Foundation Contributions',
+    desc: '121+ Merged PRs · dotnet/runtime, dotnet/roslyn, dotnet/efcore, dotnet/AspNetCore.Docs',
+    url: 'https://github.com/pulls?q=is%3Apr+author%3ASkyDevLab+is%3Amerged',
+  },
+  {
+    label: 'DotNet.AutoNormalize',
+    desc: 'GitHub & NuGet · Consistent input normalization (Span<char>, Unicode Form C) for .NET',
+    url: 'https://github.com/SkyDevLab/DotNet.AutoNormalize',
+  },
+  {
+    label: 'BugHunt — Autonomous QA Agent',
+    desc: 'GitHub · Ticket-to-Bug Playwright-based QA Agent plugin for Google Antigravity',
+    url: 'https://github.com/SkyDevLab/BugHunt',
+  },
+  {
+    label: 'WhyUI — Browser UI Interaction Debugger',
+    desc: 'GitHub & Edge Add-ons · DOM element interactivity debugger for Microsoft Edge (MV3)',
+    url: 'https://github.com/SkyDevLab/WhyUI',
+  },
+  {
     label: 'SkyWeb Auto Test Generator v2.0',
-    desc: 'Visual Studio Marketplace · Roslyn C# NUnit + Moq Generator',
+    desc: 'Visual Studio Marketplace · Roslyn C# NUnit + Moq Generator for VS 2022',
     url: 'https://marketplace.visualstudio.com/items?itemName=SuryaPratapSingh.SkywebAutoTestGenerator',
   },
   {
-    label: 'SkyWeb Mascot — Animated Coding Companion',
-    desc: 'Visual Studio Marketplace · Interactive IDE Companion for VS 2022',
-    url: 'https://marketplace.visualstudio.com/items?itemName=SuryaPratapSingh.SkyWebMascot',
-  },
-  {
-    label: 'SkyWebFramework on NuGet',
-    desc: 'NuGet Gallery · SkyWebFramework.Logging, .Caching, .Utilities (.NET 8)',
+    label: 'SkyWebFramework Suite on NuGet',
+    desc: 'NuGet Gallery · Dependency Injection, Middleware, Logging, Caching, Health Checks',
     url: 'https://www.nuget.org/packages?q=SkyWebFramework',
   },
   {
-    label: 'GitHub Profile & Open Source Repositories',
-    desc: 'github.com/SkyDevLab · PR Doctor, GravitySafeCodePaste, SkyWebFramework',
-    url: 'https://github.com/SkyDevLab',
-  },
-  {
-    label: 'Microsoft ASP.NET Core Contributions',
-    desc: 'dotnet/AspNetCore.Docs · PRs #37601, #37600, #37599 (Merged)',
-    url: 'https://github.com/dotnet/AspNetCore.Docs/pulls?q=is%3Apr+author%3ASkyDevLab',
+    label: 'github-universe — 3D Contribution Visualizer',
+    desc: 'GitHub · Three.js & WebGL 3D Solar System mapping repositories and orbiting PRs',
+    url: 'https://github.com/SkyDevLab/github-universe',
   },
 ];
 

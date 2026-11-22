@@ -7,6 +7,91 @@ import type { Project } from '@/types';
 
 // Unique abstract SVG visuals per project
 function ProjectVisualDiagram({ projectId, accentColor }: { projectId: string; accentColor: string }) {
+  if (projectId === 'dotnet-autonormalize') {
+    return (
+      <svg viewBox="0 0 400 220" fill="none" className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+        <rect x="20" y="30" width="105" height="150" rx="4" fill={accentColor} fillOpacity="0.05" stroke={accentColor} strokeOpacity="0.25" strokeWidth="1" />
+        <text x="72" y="55" textAnchor="middle" fill={accentColor} fontSize="9" fontFamily="monospace" fontWeight="bold">RAW INPUT</text>
+        <line x1="30" y1="65" x2="115" y2="65" stroke={accentColor} strokeOpacity="0.2" />
+        <text x="35" y="85" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.7">"  User\u0041\u030A "</text>
+        <text x="35" y="105" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.5">(NFD Comb)</text>
+        <text x="35" y="130" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.7">"   "</text>
+        <text x="35" y="150" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.5">(Whitespace)</text>
+
+        {/* Central Normalization Engine */}
+        <circle cx="200" cy="105" r="28" fill={accentColor} fillOpacity="0.1" stroke={accentColor} strokeWidth="1.5" />
+        <text x="200" y="100" textAnchor="middle" fill={accentColor} fontSize="8" fontFamily="monospace" fontWeight="bold">NORMALIZE</text>
+        <text x="200" y="115" textAnchor="middle" fill={accentColor} fontSize="7" fontFamily="monospace" opacity="0.7">Span&lt;char&gt;</text>
+        <path d="M125 105 L170 105" stroke={accentColor} strokeOpacity="0.4" strokeWidth="1.5" strokeDasharray="3,2" />
+        <path d="M230 105 L275 105" stroke={accentColor} strokeOpacity="0.4" strokeWidth="1.5" strokeDasharray="3,2" />
+
+        {/* Output */}
+        <rect x="275" y="30" width="105" height="150" rx="4" fill={accentColor} fillOpacity="0.08" stroke={accentColor} strokeOpacity="0.4" strokeWidth="1" />
+        <text x="327" y="55" textAnchor="middle" fill={accentColor} fontSize="9" fontFamily="monospace" fontWeight="bold">CLEAN DATA</text>
+        <line x1="285" y1="65" x2="370" y2="65" stroke={accentColor} strokeOpacity="0.2" />
+        <text x="290" y="85" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.9">"UserÅ"</text>
+        <text x="290" y="105" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.6">Unicode NFC</text>
+        <text x="290" y="130" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.9">null</text>
+        <text x="290" y="150" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.6">Empty Coalesced</text>
+      </svg>
+    );
+  }
+
+  if (projectId === 'bughunt-qa-agent') {
+    return (
+      <svg viewBox="0 0 400 220" fill="none" className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+        <rect x="20" y="25" width="100" height="45" rx="3" fill={accentColor} fillOpacity="0.08" stroke={accentColor} strokeOpacity="0.3" strokeWidth="1" />
+        <text x="70" y="45" textAnchor="middle" fill={accentColor} fontSize="9" fontFamily="monospace" fontWeight="bold">USER STORY</text>
+        <text x="70" y="58" textAnchor="middle" fill={accentColor} fontSize="7" fontFamily="monospace" opacity="0.6">Jira / ADO Ticket</text>
+        <path d="M120 47 L160 47" stroke={accentColor} strokeOpacity="0.4" strokeWidth="1.5" />
+
+        <rect x="160" y="20" width="140" height="55" rx="4" fill={accentColor} fillOpacity="0.12" stroke={accentColor} strokeWidth="1.5" />
+        <text x="230" y="45" textAnchor="middle" fill={accentColor} fontSize="10" fontFamily="monospace" fontWeight="bold">BUGHUNT AGENT</text>
+        <text x="230" y="60" textAnchor="middle" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.7">Playwright Sandboxed</text>
+        <path d="M300 47 L340 47" stroke={accentColor} strokeOpacity="0.4" strokeWidth="1.5" />
+
+        <rect x="340" y="25" width="45" height="45" rx="3" fill={accentColor} fillOpacity="0.08" stroke={accentColor} strokeOpacity="0.3" strokeWidth="1" />
+        <text x="362" y="52" textAnchor="middle" fill={accentColor} fontSize="8" fontFamily="monospace">DOM</text>
+
+        {/* Verification Pipeline */}
+        <path d="M230 75 L230 115" stroke={accentColor} strokeOpacity="0.3" strokeDasharray="3,2" />
+        <rect x="50" y="115" width="300" height="80" rx="4" fill={accentColor} fillOpacity="0.04" stroke={accentColor} strokeOpacity="0.3" strokeWidth="1" />
+        <text x="70" y="140" fill={accentColor} fontSize="9" fontFamily="monospace" fontWeight="bold">MULTI-PASS REPRODUCTION PIPELINE</text>
+        <text x="70" y="160" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.7">✓ Screenshot Evidence Capture (.png)</text>
+        <text x="70" y="175" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.7">✓ Network Tracing &amp; Console Error Dumps</text>
+      </svg>
+    );
+  }
+
+  if (projectId === 'whyui-browser-debugger') {
+    return (
+      <svg viewBox="0 0 400 220" fill="none" className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+        <rect x="25" y="25" width="350" height="170" rx="4" fill={accentColor} fillOpacity="0.04" stroke={accentColor} strokeOpacity="0.25" strokeWidth="1" />
+        <rect x="25" y="25" width="350" height="24" rx="4" fill={accentColor} fillOpacity="0.08" />
+        <circle cx="42" cy="37" r="3" fill={accentColor} fillOpacity="0.5" />
+        <circle cx="52" cy="37" r="3" fill={accentColor} fillOpacity="0.3" />
+        <circle cx="62" cy="37" r="3" fill={accentColor} fillOpacity="0.3" />
+        <text x="200" y="41" textAnchor="middle" fill={accentColor} fontSize="9" fontFamily="monospace">Microsoft Edge (MV3) — Element Inspector</text>
+
+        <rect x="50" y="70" width="120" height="40" rx="3" fill={accentColor} fillOpacity="0.1" stroke={accentColor} strokeWidth="1" />
+        <text x="110" y="94" textAnchor="middle" fill={accentColor} fontSize="9" fontFamily="monospace" fontWeight="bold">&lt;button disabled&gt;</text>
+
+        <path d="M170 90 L210 90" stroke={accentColor} strokeWidth="1.5" markerEnd="url(#arrow-whyui)" />
+        <rect x="210" y="65" width="145" height="110" rx="3" fill={accentColor} fillOpacity="0.06" stroke={accentColor} strokeOpacity="0.3" strokeWidth="1" />
+        <text x="225" y="85" fill={accentColor} fontSize="8" fontFamily="monospace" fontWeight="bold">WHYUI DIAGNOSIS:</text>
+        <text x="225" y="105" fill={accentColor} fontSize="7" fontFamily="monospace" opacity="0.8">• z-index overlay by #modal</text>
+        <text x="225" y="125" fill={accentColor} fontSize="7" fontFamily="monospace" opacity="0.8">• pointer-events: none on parent</text>
+        <text x="225" y="145" fill={accentColor} fontSize="7" fontFamily="monospace" opacity="0.8">• aria-disabled="true" set</text>
+        <text x="225" y="165" fill={accentColor} fontSize="7" fontFamily="monospace" opacity="0.8">• Zero external API calls</text>
+        <defs>
+          <marker id="arrow-whyui" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
+            <path d="M0,0 L0,6 L6,3 z" fill={accentColor} />
+          </marker>
+        </defs>
+      </svg>
+    );
+  }
+
   if (projectId === 'skyweb-auto-test-generator') {
     return (
       <svg viewBox="0 0 400 220" fill="none" className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
@@ -42,7 +127,6 @@ function ProjectVisualDiagram({ projectId, accentColor }: { projectId: string; a
   if (projectId === 'skywebframework-ecosystem') {
     return (
       <svg viewBox="0 0 400 220" fill="none" className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
-        {/* Top 3 Core NuGet packages */}
         <g>
           <rect x="15" y="20" width="115" height="50" rx="3" fill={accentColor} fillOpacity="0.08" stroke={accentColor} strokeOpacity="0.3" strokeWidth="1" />
           <text x="72" y="40" textAnchor="middle" fill={accentColor} fontSize="9" fontFamily="monospace" fontWeight="bold">.Logging</text>
@@ -55,71 +139,85 @@ function ProjectVisualDiagram({ projectId, accentColor }: { projectId: string; a
         </g>
         <g>
           <rect x="270" y="20" width="115" height="50" rx="3" fill={accentColor} fillOpacity="0.08" stroke={accentColor} strokeOpacity="0.3" strokeWidth="1" />
-          <text x="327" y="40" textAnchor="middle" fill={accentColor} fontSize="9" fontFamily="monospace" fontWeight="bold">.Utilities</text>
-          <text x="327" y="55" textAnchor="middle" fill={accentColor} fontSize="7" fontFamily="monospace" opacity="0.6">Helpers · Reflection</text>
+          <text x="327" y="40" textAnchor="middle" fill={accentColor} fontSize="9" fontFamily="monospace" fontWeight="bold">.DependencyInjection</text>
+          <text x="327" y="55" textAnchor="middle" fill={accentColor} fontSize="7" fontFamily="monospace" opacity="0.6">Auto Registration</text>
         </g>
 
-        {/* Central NuGet Pipeline */}
         <path d="M72 70 L72 100 L199 100" stroke={accentColor} strokeOpacity="0.25" strokeDasharray="3,2" />
         <path d="M199 70 L199 100" stroke={accentColor} strokeOpacity="0.25" strokeDasharray="3,2" />
         <path d="M327 70 L327 100 L199 100" stroke={accentColor} strokeOpacity="0.25" strokeDasharray="3,2" />
 
         <rect x="15" y="100" width="370" height="52" rx="4" fill={accentColor} fillOpacity="0.06" stroke={accentColor} strokeOpacity="0.45" strokeWidth="1.5" />
         <text x="200" y="122" textAnchor="middle" fill={accentColor} fontSize="12" fontFamily="monospace" fontWeight="bold">SkyWebFramework on NuGet</text>
-        <text x="200" y="140" textAnchor="middle" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.65">Result&lt;T&gt; Models · HealthCheck Middleware · Dependency Injection</text>
+        <text x="200" y="140" textAnchor="middle" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.65">Result&lt;T&gt; Models · HealthCheck Middleware · High Performance</text>
 
-        {/* Enterprise Consumption Target */}
-        <path d="M200 152 L200 175" stroke={accentColor} strokeOpacity="0.4" strokeWidth="1.5" markerEnd="url(#arrow-nuget)" />
+        <path d="M200 152 L200 175" stroke={accentColor} strokeOpacity="0.4" strokeWidth="1.5" />
         <rect x="110" y="175" width="180" height="30" rx="3" fill={accentColor} fillOpacity="0.1" stroke={accentColor} strokeOpacity="0.3" strokeWidth="1" />
         <text x="200" y="194" textAnchor="middle" fill={accentColor} fontSize="9" fontFamily="monospace">40% FASTER APP BOOTSTRAP</text>
-        <defs>
-          <marker id="arrow-nuget" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
-            <path d="M0,0 L0,6 L6,3 z" fill={accentColor} fillOpacity="0.6" />
-          </marker>
-        </defs>
       </svg>
     );
   }
 
-  if (projectId === 'skyweb-mascot') {
+  if (projectId === 'github-universe') {
     return (
       <svg viewBox="0 0 400 220" fill="none" className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
-        {/* Editor Window Outline */}
-        <rect x="25" y="20" width="350" height="175" rx="5" fill={accentColor} fillOpacity="0.04" stroke={accentColor} strokeOpacity="0.25" strokeWidth="1" />
-        <rect x="25" y="20" width="350" height="24" rx="5" fill={accentColor} fillOpacity="0.08" stroke={accentColor} strokeOpacity="0.2" />
-        <circle cx="42" cy="32" r="3.5" fill={accentColor} fillOpacity="0.5" />
-        <circle cx="54" cy="32" r="3.5" fill={accentColor} fillOpacity="0.3" />
-        <circle cx="66" cy="32" r="3.5" fill={accentColor} fillOpacity="0.3" />
-        <text x="200" y="36" textAnchor="middle" fill={accentColor} fontSize="9" fontFamily="monospace">Visual Studio 2022 — SkyWebMascot.cs</text>
+        <circle cx="200" cy="110" r="26" fill={accentColor} fillOpacity="0.2" stroke={accentColor} strokeWidth="2" />
+        <text x="200" y="114" textAnchor="middle" fill={accentColor} fontSize="8" fontFamily="monospace" fontWeight="bold">GITHUB REPO</text>
 
-        {/* Mascot Character Representation */}
-        <g transform="translate(160, 55)">
-          {/* Jetpack flame */}
-          <path d="M25 78 L20 95 L30 95 Z" fill="#F59E0B" fillOpacity="0.6" />
-          <path d="M55 78 L50 95 L60 95 Z" fill="#F59E0B" fillOpacity="0.6" />
-          {/* Jetpack tanks */}
-          <rect x="16" y="45" width="14" height="35" rx="3" fill={accentColor} fillOpacity="0.3" stroke={accentColor} strokeWidth="1" />
-          <rect x="50" y="45" width="14" height="35" rx="3" fill={accentColor} fillOpacity="0.3" stroke={accentColor} strokeWidth="1" />
-          {/* Character Body */}
-          <circle cx="40" cy="50" r="24" fill={accentColor} fillOpacity="0.12" stroke={accentColor} strokeWidth="1.5" />
-          {/* Eyes with double-eye blink */}
-          <circle cx="32" cy="48" r="3.5" fill={accentColor} />
-          <circle cx="48" cy="48" r="3.5" fill={accentColor} />
-          {/* Smile */}
-          <path d="M34 56 Q40 62 46 56" stroke={accentColor} strokeWidth="1.5" fill="none" strokeLinecap="round" />
-          {/* Electric guitar */}
-          <line x1="20" y1="65" x2="68" y2="40" stroke={accentColor} strokeWidth="2" />
-          <polygon points="15,62 25,60 20,72" fill={accentColor} fillOpacity="0.8" />
-        </g>
+        {/* Orbit Rings */}
+        <ellipse cx="200" cy="110" rx="90" ry="45" stroke={accentColor} strokeOpacity="0.2" strokeWidth="1" strokeDasharray="3,3" />
+        <ellipse cx="200" cy="110" rx="150" ry="75" stroke={accentColor} strokeOpacity="0.15" strokeWidth="1" strokeDasharray="4,4" />
 
-        {/* Interactive Features Pills */}
-        <text x="50" y="80" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.7">JETPACK FLIGHT</text>
-        <text x="50" y="105" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.7">ROCK GUITAR SOLOS</text>
-        <text x="50" y="130" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.7">PHYSICS DRAG &amp; DROP</text>
+        {/* Orbiting Satellites (Merged PRs) */}
+        <circle cx="120" cy="90" r="7" fill={accentColor} fillOpacity="0.8" />
+        <text x="120" y="75" textAnchor="middle" fill={accentColor} fontSize="7" fontFamily="monospace">PR #121</text>
 
-        <text x="270" y="80" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.7">VS 2022 ADORNMENT</text>
-        <text x="270" y="105" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.7">WPF RENDER ENGINE</text>
-        <text x="270" y="130" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.7">DOCKABLE TO MARGINS</text>
+        <circle cx="280" cy="130" r="6" fill={accentColor} fillOpacity="0.8" />
+        <text x="280" y="150" textAnchor="middle" fill={accentColor} fontSize="7" fontFamily="monospace">PR #85898</text>
+
+        <circle cx="330" cy="95" r="5" fill={accentColor} fillOpacity="0.6" />
+        <text x="330" y="82" textAnchor="middle" fill={accentColor} fontSize="6" fontFamily="monospace">PR #39403</text>
+      </svg>
+    );
+  }
+
+  if (projectId === 'aieo-website-checker') {
+    return (
+      <svg viewBox="0 0 400 220" fill="none" className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+        <rect x="30" y="30" width="140" height="160" rx="4" fill={accentColor} fillOpacity="0.05" stroke={accentColor} strokeOpacity="0.3" strokeWidth="1" />
+        <text x="100" y="55" textAnchor="middle" fill={accentColor} fontSize="9" fontFamily="monospace" fontWeight="bold">AIEO AUDIT</text>
+        <line x1="40" y1="65" x2="160" y2="65" stroke={accentColor} strokeOpacity="0.2" />
+        <text x="45" y="85" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.8">✓ Schema.org JSON-LD</text>
+        <text x="45" y="105" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.8">✓ Entity Disambiguation</text>
+        <text x="45" y="125" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.8">✓ llms.txt Discovery</text>
+        <text x="45" y="145" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.8">✓ RAG Answer Readiness</text>
+
+        <path d="M170 110 L230 110" stroke={accentColor} strokeWidth="1.5" strokeDasharray="3,2" />
+
+        <rect x="230" y="45" width="140" height="130" rx="4" fill={accentColor} fillOpacity="0.1" stroke={accentColor} strokeOpacity="0.5" strokeWidth="1.5" />
+        <text x="300" y="75" textAnchor="middle" fill={accentColor} fontSize="10" fontFamily="monospace" fontWeight="bold">LLM READINESS</text>
+        <text x="300" y="105" textAnchor="middle" fill={accentColor} fontSize="24" fontFamily="monospace" fontWeight="black">98/100</text>
+        <text x="300" y="130" textAnchor="middle" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.7">Perplexity · ChatGPT</text>
+        <text x="300" y="145" textAnchor="middle" fill={accentColor} fontSize="8" fontFamily="monospace" opacity="0.7">Claude · Gemini Ready</text>
+      </svg>
+    );
+  }
+
+  if (projectId === 'dark-knight-vs-theme') {
+    return (
+      <svg viewBox="0 0 400 220" fill="none" className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+        <rect x="25" y="25" width="350" height="170" rx="4" fill="#0b0c10" stroke={accentColor} strokeOpacity="0.4" strokeWidth="1.5" />
+        <rect x="25" y="25" width="350" height="24" rx="4" fill={accentColor} fillOpacity="0.15" />
+        <text x="200" y="41" textAnchor="middle" fill={accentColor} fontSize="9" fontFamily="monospace">Visual Studio 2022 — Batcave Workstation</text>
+        <text x="45" y="75" fill="#45f3ff" fontSize="8" fontFamily="monospace">public record</text>
+        <text x="120" y="75" fill="#ffffff" fontSize="8" fontFamily="monospace">BatmobileTelemetry(</text>
+        <text x="60" y="95" fill="#45f3ff" fontSize="8" fontFamily="monospace">string</text>
+        <text x="100" y="95" fill="#ffd700" fontSize="8" fontFamily="monospace">ArmorStatus,</text>
+        <text x="60" y="115" fill="#45f3ff" fontSize="8" fontFamily="monospace">int</text>
+        <text x="85" y="115" fill="#ffd700" fontSize="8" fontFamily="monospace">PowerLevels);</text>
+        <rect x="250" y="65" width="110" height="70" rx="3" fill={accentColor} fillOpacity="0.1" stroke={accentColor} strokeOpacity="0.3" />
+        <text x="305" y="90" textAnchor="middle" fill={accentColor} fontSize="8" fontFamily="monospace">HIGH CONTRAST</text>
+        <text x="305" y="110" textAnchor="middle" fill={accentColor} fontSize="7" fontFamily="monospace" opacity="0.7">Zero Eye Strain</text>
       </svg>
     );
   }
@@ -149,7 +247,7 @@ function ProjectVisualDiagram({ projectId, accentColor }: { projectId: string; a
     );
   }
 
-  // GravitySafeCodePaste
+  // GravitySafeCodePaste (Default fallback)
   return (
     <svg viewBox="0 0 400 220" fill="none" className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
       <rect x="20" y="70" width="100" height="80" rx="3" fill={accentColor} fillOpacity="0.06" stroke={accentColor} strokeOpacity="0.25" strokeWidth="1" />
@@ -186,7 +284,7 @@ export default function ProjectCard({ project, index, onOpenCaseStudy }: Project
       ref={ref}
       initial={{ opacity: 0, y: 60 }}
       animate={isInView ? { opacity: 1, y: 0 } : {}}
-      transition={{ delay: index * 0.1, duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+      transition={{ delay: index * 0.08, duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
       className="group relative border border-nearblack/[0.08] hover:border-nearblack/20 transition-all duration-500 bg-linen hover:shadow-xl hover:shadow-nearblack/[0.04] flex flex-col justify-between"
     >
       {/* Visual area */}
