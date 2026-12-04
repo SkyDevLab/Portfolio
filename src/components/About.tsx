@@ -80,6 +80,15 @@ export default function About() {
                 </div>
               </div>
 
+              <div className="flex items-start gap-4 p-5 border border-purple-500/20 bg-purple-500/[0.03]">
+                <Award size={20} className="text-purple-600 mt-0.5 flex-shrink-0" />
+                <div>
+                  <div className="font-mono text-[9px] tracking-[0.12em] text-purple-600 mb-1 uppercase font-semibold">Community Membership</div>
+                  <div className="text-nearblack font-bold text-sm">.NET Foundation Member</div>
+                  <div className="text-nearblack/60 text-xs mt-0.5">Official member of the .NET Foundation supporting open-source innovation, governance, and community growth across the .NET ecosystem.</div>
+                </div>
+              </div>
+
               <div className="flex items-start gap-4 p-5 border border-nearblack/[0.08] bg-white/60">
                 <Award size={20} className="text-accent mt-0.5 flex-shrink-0" />
                 <div>

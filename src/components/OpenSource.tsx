@@ -196,7 +196,7 @@ export default function OpenSource() {
               <Star size={20} className="text-accent" />
             </div>
             <div>
-              <div className="text-white font-semibold text-base">Microsoft MVP · GitHub Developer Program &amp; Microsoft Contributor</div>
+              <div className="text-white font-semibold text-base">Microsoft MVP · .NET Foundation Member · GitHub Developer Program</div>
               <div className="font-mono text-xs text-white/50 mt-0.5">
                 121+ merged PRs across <span className="text-white/80">dotnet/runtime</span>, <span className="text-white/80">dotnet/roslyn</span>, <span className="text-white/80">dotnet/efcore</span>, &amp; <span className="text-white/80">dotnet/AspNetCore.Docs</span>
               </div>

@@ -30,6 +30,7 @@ export const metadata: Metadata = {
     "Surya Pratap Singh SkyDevLab",
     "Microsoft MVP",
     "Most Valuable Professional",
+    ".NET Foundation Member",
     ".NET Developer",
     "C# Developer",
     "ASP.NET Core",
@@ -92,8 +93,13 @@ const personJsonLd = {
     "https://github.com/SkyDevLab",
     "https://www.linkedin.com/in/surya-pratap-singh-1a75b4222/",
   ],
-  jobTitle: "Microsoft MVP · Software Engineer",
+  jobTitle: "Microsoft MVP · .NET Foundation Member · Software Engineer",
   award: "Microsoft Most Valuable Professional (MVP)",
+  memberOf: {
+    "@type": "Organization",
+    name: ".NET Foundation",
+    url: "https://dotnetfoundation.org/",
+  },
   knowsAbout: [
     "C#",
     ".NET",

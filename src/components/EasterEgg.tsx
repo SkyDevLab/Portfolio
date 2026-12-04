@@ -21,6 +21,7 @@ const bootLines = [
   '> Loading SkyWebFramework packages from NuGet...',
   '> NuGet feed: Logging, Caching, Utilities [ONLINE]',
   '> Microsoft award: MICROSOFT MVP [VERIFIED ✓]',
+  '> Community membership: .NET FOUNDATION MEMBER [VERIFIED ✓]',
   '> Azure credential: AZ-204 CERTIFIED',
   '',
   '> ACCESS GRANTED. Welcome, Surya.',

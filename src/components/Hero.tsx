@@ -94,6 +94,10 @@ export default function Hero() {
               <Award size={12} className="text-accent" />
               <span>MICROSOFT MVP</span>
             </div>
+            <div className="flex items-center gap-2 px-3 py-1 bg-purple-500/10 border border-purple-500/25 font-mono text-[10px] tracking-[0.1em] text-purple-700 font-semibold uppercase">
+              <ShieldCheck size={12} className="text-purple-600" />
+              <span>.NET FOUNDATION MEMBER</span>
+            </div>
             <div className="flex items-center gap-2 px-3 py-1 bg-nearblack/[0.04] border border-nearblack/[0.08] font-mono text-[10px] tracking-[0.1em] text-nearblack/70 uppercase">
               <ShieldCheck size={12} className="text-accent" />
               <span>AZ-204 CERTIFIED</span>
@@ -144,6 +148,8 @@ export default function Hero() {
             >
               <span>MICROSOFT MVP</span>
               <span className="text-nearblack/20">·</span>
+              <span>.NET FOUNDATION MEMBER</span>
+              <span className="text-nearblack/20">·</span>
               <span>C# / .NET</span>
               <span className="text-nearblack/20">·</span>
               <span>121+ MERGED MICROSOFT PRs</span>
@@ -160,7 +166,7 @@ export default function Hero() {
               transition={{ delay: 0.65, duration: 0.8, ease: EASE }}
               className="text-base sm:text-lg text-nearblack/70 leading-relaxed font-normal max-w-xl mb-8"
             >
-              <strong className="text-nearblack font-semibold">Microsoft MVP</strong>, Software Engineer, and Core Open-Source Contributor with 4+ years of experience architecting high-performance enterprise systems across <strong className="text-nearblack font-semibold">.NET, C#, Roslyn, Azure, AWS, and Playwright</strong>. Creator of <strong className="text-nearblack font-semibold">DotNet.AutoNormalize</strong>, <strong className="text-nearblack font-semibold">BugHunt</strong>, and <strong className="text-nearblack font-semibold">WhyUI</strong>, with 121+ merged PRs across the Microsoft &amp; .NET Foundation ecosystem.
+              <strong className="text-nearblack font-semibold">Microsoft MVP</strong>, <strong className="text-nearblack font-semibold">.NET Foundation Member</strong>, and Software Engineer with 4+ years of experience architecting high-performance enterprise systems across <strong className="text-nearblack font-semibold">.NET, C#, Roslyn, Azure, AWS, and Playwright</strong>. Creator of <strong className="text-nearblack font-semibold">DotNet.AutoNormalize</strong>, <strong className="text-nearblack font-semibold">BugHunt</strong>, and <strong className="text-nearblack font-semibold">WhyUI</strong>, with 121+ merged PRs across the Microsoft &amp; .NET Foundation ecosystem.
             </motion.p>
 
             {/* Tech tags preview */}
