@@ -4,9 +4,9 @@ import "./globals.css";
 
 const siteUrl = "https://skydevlab.github.io/Portfolio";
 const siteName = "Surya Pratap Singh | SkyDevLab";
-const title = "Surya Pratap Singh — SkyDevLab | .NET Developer & Open Source Contributor";
+const title = "Surya Pratap Singh — Microsoft MVP | SkyDevLab | .NET Developer & Open Source Contributor";
 const description =
-  "Official portfolio of Surya Pratap Singh, the developer behind SkyDevLab. .NET developer, open-source contributor, and software builder creating developer tools, libraries, browser extensions, and web applications.";
+  "Official portfolio of Surya Pratap Singh (SkyDevLab) — Microsoft MVP, .NET developer, and open-source contributor creating developer tools, libraries, browser extensions, and web applications.";
 
 const geist = Geist({
   variable: "--font-geist-sans",
@@ -28,6 +28,8 @@ export const metadata: Metadata = {
     "Surya Pratap Singh",
     "SkyDevLab",
     "Surya Pratap Singh SkyDevLab",
+    "Microsoft MVP",
+    "Most Valuable Professional",
     ".NET Developer",
     "C# Developer",
     "ASP.NET Core",
@@ -90,7 +92,8 @@ const personJsonLd = {
     "https://github.com/SkyDevLab",
     "https://www.linkedin.com/in/surya-pratap-singh-1a75b4222/",
   ],
-  jobTitle: "Software Engineer",
+  jobTitle: "Microsoft MVP · Software Engineer",
+  award: "Microsoft Most Valuable Professional (MVP)",
   knowsAbout: [
     "C#",
     ".NET",

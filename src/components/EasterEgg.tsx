@@ -20,6 +20,7 @@ const bootLines = [
   '> Extensions: SkyWeb Auto Test Generator & SkyWeb Mascot [ACTIVE]',
   '> Loading SkyWebFramework packages from NuGet...',
   '> NuGet feed: Logging, Caching, Utilities [ONLINE]',
+  '> Microsoft award: MICROSOFT MVP [VERIFIED ✓]',
   '> Azure credential: AZ-204 CERTIFIED',
   '',
   '> ACCESS GRANTED. Welcome, Surya.',

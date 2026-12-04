@@ -63,14 +63,23 @@ export default function About() {
             transition={{ delay: 0.3, duration: 0.8, ease: EASE }}
           >
             <p className="text-nearblack/80 text-lg md:text-xl leading-relaxed mb-6 font-normal">
-              Results-driven <strong className="text-nearblack font-semibold">Software Engineer</strong> with over 4 years of experience architecting, developing, and deploying high-performance enterprise web applications, desktop clients, and event-driven microservices.
+              <strong className="text-nearblack font-semibold">Microsoft Most Valuable Professional (MVP)</strong> &amp; results-driven <strong className="text-nearblack font-semibold">Software Engineer</strong> with over 4 years of experience architecting, developing, and deploying high-performance enterprise web applications, desktop clients, and event-driven microservices.
             </p>
             <p className="text-nearblack/60 text-base leading-relaxed mb-8 font-light">
               Specialized expertise in C#, ASP.NET Core/MVC, RESTful APIs, Entity Framework Core, LINQ, and cloud architectures across Microsoft Azure and AWS. Proven track record of building containerized microservices with Docker, Kubernetes, and Apache Kafka, and publishing developer tooling across NuGet and the Visual Studio Marketplace.
             </p>
 
-            {/* Certifications Card */}
+            {/* Certifications & Awards Card */}
             <div className="space-y-3 mb-8">
+              <div className="flex items-start gap-4 p-5 border border-accent/25 bg-accent/[0.04]">
+                <Award size={20} className="text-accent mt-0.5 flex-shrink-0" />
+                <div>
+                  <div className="font-mono text-[9px] tracking-[0.12em] text-accent mb-1 uppercase font-semibold">Microsoft Award</div>
+                  <div className="text-nearblack font-bold text-sm">Microsoft Most Valuable Professional (MVP)</div>
+                  <div className="text-nearblack/60 text-xs mt-0.5">Recognized by Microsoft for technical leadership, open-source contributions to the .NET ecosystem, and developer tooling impact.</div>
+                </div>
+              </div>
+
               <div className="flex items-start gap-4 p-5 border border-nearblack/[0.08] bg-white/60">
                 <Award size={20} className="text-accent mt-0.5 flex-shrink-0" />
                 <div>

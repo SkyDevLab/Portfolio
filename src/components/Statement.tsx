@@ -64,6 +64,8 @@ export default function Statement() {
             <div className="w-8 h-px bg-white/20" />
             <span>SURYA PRATAP SINGH</span>
             <span className="text-white/15">·</span>
+            <span>MICROSOFT MVP</span>
+            <span className="text-white/15">·</span>
             <span>SOFTWARE ENGINEER</span>
             <span className="text-white/15">·</span>
             <span>AZ-204</span>

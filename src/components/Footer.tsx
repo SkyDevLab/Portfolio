@@ -29,7 +29,7 @@ export default function Footer() {
           <div>
             <div className="font-mono text-sm font-medium tracking-[0.15em] text-white/80 mb-2">SKYDEVLAB</div>
             <div className="font-mono text-[10px] tracking-[0.1em] text-white/30 uppercase">
-              SOFTWARE ENGINEER · C# / .NET · CLOUD · OPEN SOURCE
+              MICROSOFT MVP · SOFTWARE ENGINEER · C# / .NET · CLOUD · OPEN SOURCE
             </div>
           </div>
 

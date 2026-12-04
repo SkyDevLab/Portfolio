@@ -90,8 +90,12 @@ export default function Hero() {
           </div>
 
           <div className="flex flex-wrap items-center gap-3">
-            <div className="flex items-center gap-2 px-3 py-1 bg-nearblack/[0.04] border border-nearblack/[0.08] font-mono text-[10px] tracking-[0.1em] text-nearblack/70 uppercase">
+            <div className="flex items-center gap-2 px-3 py-1 bg-accent/10 border border-accent/25 font-mono text-[10px] tracking-[0.1em] text-accent font-semibold uppercase">
               <Award size={12} className="text-accent" />
+              <span>MICROSOFT MVP</span>
+            </div>
+            <div className="flex items-center gap-2 px-3 py-1 bg-nearblack/[0.04] border border-nearblack/[0.08] font-mono text-[10px] tracking-[0.1em] text-nearblack/70 uppercase">
+              <ShieldCheck size={12} className="text-accent" />
               <span>AZ-204 CERTIFIED</span>
             </div>
             <div className="flex items-center gap-2 px-3 py-1 bg-green-500/10 border border-green-500/20 font-mono text-[10px] tracking-[0.1em] text-green-700 uppercase">
@@ -138,6 +142,8 @@ export default function Hero() {
               transition={{ delay: 0.5, duration: 0.7, ease: EASE }}
               className="font-mono text-xs md:text-sm tracking-[0.12em] text-accent font-medium mb-6 uppercase flex flex-wrap items-center gap-2"
             >
+              <span>MICROSOFT MVP</span>
+              <span className="text-nearblack/20">·</span>
               <span>C# / .NET</span>
               <span className="text-nearblack/20">·</span>
               <span>121+ MERGED MICROSOFT PRs</span>
@@ -154,7 +160,7 @@ export default function Hero() {
               transition={{ delay: 0.65, duration: 0.8, ease: EASE }}
               className="text-base sm:text-lg text-nearblack/70 leading-relaxed font-normal max-w-xl mb-8"
             >
-              Results-driven Software Engineer and Core Open-Source Contributor with 4+ years of experience architecting high-performance enterprise systems across <strong className="text-nearblack font-semibold">.NET, C#, Roslyn, Azure, AWS, and Playwright</strong>. Creator of <strong className="text-nearblack font-semibold">DotNet.AutoNormalize</strong>, <strong className="text-nearblack font-semibold">BugHunt</strong>, and <strong className="text-nearblack font-semibold">WhyUI</strong>, with 121+ merged PRs across the Microsoft &amp; .NET Foundation ecosystem.
+              <strong className="text-nearblack font-semibold">Microsoft MVP</strong>, Software Engineer, and Core Open-Source Contributor with 4+ years of experience architecting high-performance enterprise systems across <strong className="text-nearblack font-semibold">.NET, C#, Roslyn, Azure, AWS, and Playwright</strong>. Creator of <strong className="text-nearblack font-semibold">DotNet.AutoNormalize</strong>, <strong className="text-nearblack font-semibold">BugHunt</strong>, and <strong className="text-nearblack font-semibold">WhyUI</strong>, with 121+ merged PRs across the Microsoft &amp; .NET Foundation ecosystem.
             </motion.p>
 
             {/* Tech tags preview */}
@@ -236,14 +242,14 @@ export default function Hero() {
                   }}
                 />
 
-                {/* Top Badge: Microsoft Azure Certified */}
+                {/* Top Badge: Microsoft MVP & Azure Certified */}
                 <div className="absolute top-4 left-4 right-4 flex items-center justify-between pointer-events-none">
                   <div className="flex items-center gap-1.5 px-3 py-1.5 bg-nearblack/80 backdrop-blur-md rounded-full text-white font-mono text-[9px] tracking-widest uppercase border border-white/10 shadow-lg">
                     <ShieldCheck size={11} className="text-accent" />
                     <span>AZ-204 CERTIFIED</span>
                   </div>
-                  <div className="px-2.5 py-1 bg-white/90 backdrop-blur-md rounded-full text-nearblack font-mono text-[9px] tracking-wider uppercase border border-nearblack/5 shadow-sm">
-                    MICROSOFT AZURE
+                  <div className="px-2.5 py-1 bg-accent/90 backdrop-blur-md rounded-full text-white font-mono text-[9px] tracking-wider uppercase border border-white/20 shadow-sm font-semibold">
+                    MICROSOFT MVP
                   </div>
                 </div>
 
@@ -252,7 +258,7 @@ export default function Hero() {
                   <div className="flex items-center justify-between">
                     <div>
                       <div className="text-xs font-bold tracking-tight text-white">Surya Pratap Singh</div>
-                      <div className="font-mono text-[9px] text-white/60 tracking-wider">C# · .NET Core · Cloud Architectures</div>
+                      <div className="font-mono text-[9px] text-white/60 tracking-wider">Microsoft MVP · C# · .NET Core · Cloud</div>
                     </div>
                     <div className="text-right font-mono text-[9px] text-accent font-medium">
                       NOIDA, INDIA
